@@ -1,0 +1,29 @@
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+*.ncb
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
